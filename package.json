@@ -1,0 +1,12 @@
+{
+  "name": "arena-backend",
+  "version": "1.0.0",
+  "description": "Arena Game — WebSocket backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
